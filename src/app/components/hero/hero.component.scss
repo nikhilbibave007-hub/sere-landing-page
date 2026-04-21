@@ -1,0 +1,86 @@
+$primary: #2e7d32;
+$primary-dark: #1b5e20;
+
+.hero {
+  background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+  padding: 5rem 0 4rem;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    align-items: center;
+    text-align: center;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      text-align: left;
+      align-items: center;
+    }
+  }
+
+  &__text { flex: 1; }
+
+  &__badge {
+    display: inline-block;
+    background: #c8e6c9;
+    color: $primary-dark;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+  }
+
+  &__title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: $primary-dark;
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+  }
+
+  &__tagline {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: $primary;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  &__desc {
+    color: #444;
+    font-size: 1.05rem;
+    max-width: 480px;
+    margin: 0 auto 1.75rem;
+
+    @media (min-width: 768px) { margin-left: 0; }
+  }
+
+  &__btn { font-size: 1.05rem; padding: 0.85rem 2rem; }
+
+  &__visual {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+  }
+
+  &__egg-wrap {
+    display: flex;
+    gap: 1rem;
+    font-size: 3.5rem;
+    align-items: flex-end;
+  }
+
+  &__egg {
+    animation: float 3s ease-in-out infinite;
+    &--2 { animation-delay: .5s; font-size: 4rem; }
+    &--3 { animation-delay: 1s; }
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}

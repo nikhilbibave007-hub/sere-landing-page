@@ -1,0 +1,81 @@
+// ── Variables ──────────────────────────────────────────────
+$primary:       #2e7d32;
+$primary-light: #4caf50;
+$primary-dark:  #1b5e20;
+$accent:        #f9a825;
+$bg:            #ffffff;
+$bg-alt:        #f5f7f5;
+$text:          #1a1a1a;
+$text-muted:    #555555;
+$radius:        8px;
+$shadow:        0 2px 12px rgba(0,0,0,.08);
+
+// ── Reset / Base ───────────────────────────────────────────
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  color: $text;
+  background: $bg;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: $primary; text-decoration: none; }
+
+// ── Shared container ──────────────────────────────────────
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+// ── Section spacing ───────────────────────────────────────
+section {
+  padding: 4rem 0;
+}
+
+.section-alt { background: $bg-alt; }
+
+// ── Typography helpers ────────────────────────────────────
+.section-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: $primary-dark;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: $text-muted;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+// ── Button ────────────────────────────────────────────────
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border-radius: $radius;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background .2s, transform .15s;
+
+  &-primary {
+    background: $primary;
+    color: #fff;
+    &:hover { background: $primary-dark; transform: translateY(-2px); }
+  }
+
+  &-outline {
+    background: transparent;
+    color: $primary;
+    border: 2px solid $primary;
+    &:hover { background: $primary; color: #fff; transform: translateY(-2px); }
+  }
+}

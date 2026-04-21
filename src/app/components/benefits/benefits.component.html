@@ -1,0 +1,15 @@
+<section id="benefits">
+  <div class="container benefits__inner">
+    <h2 class="section-title">Why It Matters for You</h2>
+    <p class="section-subtitle">Real, practical benefits for small-scale farmers.</p>
+    <ul class="benefits__list">
+      <li *ngFor="let b of benefits" class="benefits__item">
+        <span class="benefits__check">✔</span>
+        <div>
+          <strong>{{ b.title }}</strong>
+          <p>{{ b.desc }}</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>

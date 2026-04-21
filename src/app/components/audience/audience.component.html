@@ -1,0 +1,13 @@
+<section id="audience">
+  <div class="container">
+    <h2 class="section-title">Who Is This For?</h2>
+    <p class="section-subtitle">The Sere incubator is made for people who are serious about growing their poultry business.</p>
+    <div class="audience__grid">
+      <div class="audience__card" *ngFor="let a of audiences">
+        <span class="audience__icon">{{ a.icon }}</span>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>

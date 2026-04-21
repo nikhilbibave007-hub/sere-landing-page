@@ -1,0 +1,41 @@
+$primary: #2e7d32;
+$primary-dark: #1b5e20;
+
+.cta {
+  background: linear-gradient(135deg, $primary-dark, $primary);
+  color: #fff;
+  text-align: center;
+
+  &__inner { max-width: 680px; }
+
+  &__title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  &__desc {
+    font-size: 1.05rem;
+    opacity: .9;
+    margin-bottom: 2rem;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .btn-primary {
+    background: #fff;
+    color: $primary-dark;
+    &:hover { background: #e8f5e9; transform: translateY(-2px); }
+  }
+
+  .btn-outline {
+    border-color: #fff;
+    color: #fff;
+    &:hover { background: #fff; color: $primary-dark; transform: translateY(-2px); }
+  }
+}

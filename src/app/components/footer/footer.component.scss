@@ -1,0 +1,48 @@
+$primary: #2e7d32;
+$primary-dark: #1b5e20;
+
+.footer {
+  background: #1a2e1a;
+  color: #ccc;
+  padding-top: 3rem;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-bottom: 2.5rem;
+
+    @media (min-width: 600px) { grid-template-columns: repeat(2, 1fr); }
+    @media (min-width: 900px) { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  &__logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  &__brand p { font-size: 0.9rem; }
+
+  &__contact, &__links {
+    h4 { color: #fff; margin-bottom: 0.75rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: .05em; }
+    p, a { font-size: 0.9rem; color: #aaa; display: block; margin-bottom: 0.4rem; }
+    a:hover { color: #81c784; }
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    a { color: #aaa; &:hover { color: #81c784; } }
+  }
+
+  &__bottom {
+    border-top: 1px solid #2e4a2e;
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+  }
+}

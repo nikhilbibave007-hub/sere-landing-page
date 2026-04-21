@@ -1,0 +1,29 @@
+$primary: #2e7d32;
+$primary-dark: #1b5e20;
+$radius: 8px;
+$shadow: 0 2px 12px rgba(0,0,0,.08);
+
+.trust {
+  &__inner {}
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @media (min-width: 600px) { grid-template-columns: repeat(2, 1fr); }
+    @media (min-width: 900px) { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  &__card {
+    background: #fff;
+    border-radius: $radius;
+    padding: 1.75rem;
+    box-shadow: $shadow;
+
+    h3 { font-size: 1.05rem; color: $primary-dark; margin: 0.75rem 0 0.5rem; }
+    p  { color: #555; font-size: 0.93rem; }
+  }
+
+  &__icon { font-size: 2rem; }
+}

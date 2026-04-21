@@ -1,0 +1,13 @@
+<section id="features" class="section-alt">
+  <div class="container">
+    <h2 class="section-title">Key Features</h2>
+    <p class="section-subtitle">Everything you need for a successful hatch — built right in.</p>
+    <div class="features__grid">
+      <article class="feature-card" *ngFor="let f of features">
+        <span class="feature-card__icon">{{ f.icon }}</span>
+        <h3 class="feature-card__title">{{ f.title }}</h3>
+        <p class="feature-card__desc">{{ f.desc }}</p>
+      </article>
+    </div>
+  </div>
+</section>

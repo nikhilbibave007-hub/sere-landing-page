@@ -1,0 +1,20 @@
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="#" class="navbar__brand">🌱 Sere Innovations</a>
+    <nav class="navbar__links">
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#features">Features</a>
+      <a href="#contact" class="btn btn-primary navbar__cta">Get in Touch</a>
+    </nav>
+    <button class="navbar__toggle" (click)="toggleMenu()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="navbar__mobile" [class.open]="menuOpen">
+    <a href="#problem" (click)="toggleMenu()">Problem</a>
+    <a href="#solution" (click)="toggleMenu()">Solution</a>
+    <a href="#features" (click)="toggleMenu()">Features</a>
+    <a href="#contact" (click)="toggleMenu()" class="btn btn-primary">Get in Touch</a>
+  </nav>
+</header>
